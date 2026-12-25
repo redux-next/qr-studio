@@ -275,11 +275,9 @@ Before running QR Studio locally, install:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/redux-next/qr-studio.git
 cd qr-studio
 ```
-
-Replace `<your-repository-url>` with your GitHub repository URL.
 
 ### 2. Install Dependencies
 
